@@ -76,6 +76,11 @@ Logs appear in LSPosed under the tag `AllScreenshots`. To remove it, disable it
 in LSPosed and reboot. If the device won't boot, use Android safe mode (Magisk
 disables modules) or `adb shell su -c "touch /data/adb/modules/zygisk_lsposed/disable"`.
 
+### Upgrading from 1.0
+
+Version 1.1 has a new package name, so Android treats it as a separate app.
+Install and enable 1.1, uninstall 1.0 (`dev.local.allscreenshots`), then reboot.
+
 ## Acknowledgements
 
 The Android hook points were learned by reading these open-source modules. No

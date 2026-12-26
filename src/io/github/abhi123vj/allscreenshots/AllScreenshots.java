@@ -1,4 +1,4 @@
-package dev.local.allscreenshots;
+package io.github.abhi123vj.allscreenshots;
 
 import android.content.Context;
 import android.hardware.display.DisplayManager;
