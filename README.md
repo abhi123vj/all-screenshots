@@ -3,11 +3,12 @@
 An LSPosed (Xposed) module that allows screenshots and screen recordings in
 apps that block them, and stops Android notifying apps that a capture happened.
 
-Built and tested on **LineageOS 24.0 (Android 17)**. It should work on other
-Android 15+ ROMs, but the system methods it hooks can differ between versions
-and OEMs, so test before relying on it.
+**Android 17 only.** Tested on one phone: a OnePlus 11 with LineageOS 24.0.
+Screenshots are confirmed working there. Screen recording support is included but
+has not been tested yet. Other Android 17 ROMs may differ.
 
-> **Requires:** Magisk (or another root solution) with Zygisk, and LSPosed.
+> **Requires:** Magisk (or another root solution) with Zygisk, and LSPosed with
+> module API 101 or newer.
 
 ## What it does
 
@@ -66,7 +67,8 @@ an already-installed copy. Neither `.keystore/` nor `dist/` is committed.
 
 ## Install
 
-1. Install the APK from `dist/`.
+1. Install the APK from [Releases](https://github.com/abhi123vj/all-screenshots/releases),
+   or your own build from `dist/`.
 2. In LSPosed, enable the module with **only System Framework** in its scope.
 3. Reboot.
 
