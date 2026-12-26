@@ -1,0 +1,8 @@
+# Local build toolchain (JDK, build-tools, platform, libxposed aar)
+/.build-tools/
+# Signing key — never commit; back it up separately
+/.keystore/
+# Build output
+/dist/
+*.apk
+*.idsig
